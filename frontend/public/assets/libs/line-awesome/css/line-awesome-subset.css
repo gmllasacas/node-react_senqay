@@ -1,0 +1,68 @@
+.lar,
+.las,
+.lab {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+
+@font-face {
+  font-family: "Line Awesome Brands";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/la-brands-400.woff2") format("woff2"),
+       url("../fonts/la-brands-400.woff") format("woff"),
+       url("../fonts/la-brands-400.ttf") format("truetype");
+}
+.lab {
+  font-family: "Line Awesome Brands";
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Line Awesome Free";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../fonts/la-regular-400.woff2") format("woff2"),
+       url("../fonts/la-regular-400.woff") format("woff"),
+       url("../fonts/la-regular-400.ttf") format("truetype");
+}
+.lar {
+  font-family: "Line Awesome Free";
+  font-weight: 400;
+}
+
+@font-face {
+  font-family: "Line Awesome Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("../fonts/la-solid-900.woff2") format("woff2"),
+       url("../fonts/la-solid-900.woff") format("woff"),
+       url("../fonts/la-solid-900.ttf") format("truetype");
+}
+.las {
+  font-family: "Line Awesome Free";
+  font-weight: 900;
+}
+
+.la-arrow-left:before { content: "\f060"; }
+.la-check:before { content: "\f00c"; }
+.la-envelope:before { content: "\f0e0"; }
+.la-facebook-f:before { content: "\f39e"; }
+.la-headphones:before { content: "\f025"; }
+.la-instagram:before { content: "\f16d"; }
+.la-long-arrow-alt-right:before { content: "\f30b"; }
+.la-mobile:before { content: "\f10b"; }
+.la-phone:before { content: "\f095"; }
+.la-shopping-bag:before { content: "\f290"; }
+.la-sms:before { content: "\f7cd"; }
+.la-times:before { content: "\f00d"; }
+.la-twitter:before { content: "\f099"; }
+
